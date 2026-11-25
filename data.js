@@ -1,5 +1,6 @@
 // Vidéos du portfolio de Matéo (Pentama).
-window.V = [{"id": "lEpo2ATObvw","titre": "J’ai affronté le MONDE ENTIER avec la PIRE ÉQUIPE de FC27 !","client": "Skinra","date": "2026-10-17","vues": 259069,"duree": 1123,"role": "Montage","credit": "Skinra - Pentama","type": "Gaming / Best Of"},
+window.V = [{"id": "z2hbNUuqizQ","titre": "MES PREMIÈRES HEURES SUR GTA VI SONT INCROYABLES !","client": "Domingo","date": "2026-11-24","vues": 52867,"duree": 2210,"role": "Montage","credit": "Montage : Pentama","type": "Gaming / Best Of"},
+{"id": "lEpo2ATObvw","titre": "J’ai affronté le MONDE ENTIER avec la PIRE ÉQUIPE de FC27 !","client": "Skinra","date": "2026-10-17","vues": 259069,"duree": 1123,"role": "Montage","credit": "Skinra - Pentama","type": "Gaming / Best Of"},
 {"id": "Xgn7pgmPPgw","titre": "Je deviens le ROI de THE GROUNDS sur FC27 !","client": "Skinra","date": "2026-10-03","vues": 316137,"duree": 1651,"role": "Montage","credit": "Skinra - Miouniou - Pentama","type": "Gaming / Best Of"},
 {"id": "5pA6365vQz0","titre": "J’ai essayé le Jeu qui veut REMPLACER FC27 ! (je suis encore choqué)","client": "Skinra","date": "2026-09-12","vues": 296446,"duree": 1334,"role": "Montage","credit": "Skinra - Pentama - Miouniou - Emil","type": "Gaming / Best Of"},
 {"id": "DvQWWINnf2g","titre": "C'était mon dernier ZEVENT...","client": "Domingo","date": "2026-09-08","vues": 547819,"duree": 4219,"role": "Montage","credit": "Montage : Pentama","type": "Gaming / Best Of"},

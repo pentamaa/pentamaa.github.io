@@ -1,5 +1,6 @@
 // Vidéos du portfolio de Matéo (Pentama).
-window.V = [{"id": "gneQdg2fo6U","titre": "CES PILOTES SONT COMPLÈTEMENT FOUS ! 24H au Bol D'or 2026","client": "Pearja","date": "2026-11-29","vues": 8,"duree": 1349,"role": "Montage","credit": "Montage : Pentama","type": "Vlog / Live"},
+window.V = [{"id": "hQ6Ku_tu2G8","titre": "JE FAIS N'IMPORTE QUOI SUR GTA VI ET JE LE PAIE CHER !","client": "Domingo","date": "2026-12-02","vues": 2384,"duree": 2376,"role": "Montage","credit": "Montage : Pentama","type": "Gaming / Best Of"},
+{"id": "gneQdg2fo6U","titre": "CES PILOTES SONT COMPLÈTEMENT FOUS ! 24H au Bol D'or 2026","client": "Pearja","date": "2026-11-29","vues": 8,"duree": 1349,"role": "Montage","credit": "Montage : Pentama","type": "Vlog / Live"},
 {"id": "Q1SF3czMwOQ","titre": "1 HEURE pour SURVIVRE sur GTA VI !","client": "Skinra","date": "2026-11-26","vues": 14668,"duree": 1040,"role": "Montage","credit": "Montage : Skinra - Pentama","type": "Gaming / Best Of"},
 {"id": "z2hbNUuqizQ","titre": "MES PREMIÈRES HEURES SUR GTA VI SONT INCROYABLES !","client": "Domingo","date": "2026-11-24","vues": 52867,"duree": 2210,"role": "Montage","credit": "Montage : Pentama","type": "Gaming / Best Of"},
 {"id": "lEpo2ATObvw","titre": "J’ai affronté le MONDE ENTIER avec la PIRE ÉQUIPE de FC27 !","client": "Skinra","date": "2026-10-17","vues": 259069,"duree": 1123,"role": "Montage","credit": "Skinra - Pentama","type": "Gaming / Best Of"},
